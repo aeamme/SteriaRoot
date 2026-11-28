@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SteriaRoot</string>
+    <string name="nav_overview">Ana Sayfa</string>
+    <string name="nav_history">Geçmiş</string>
+    <string name="nav_exploits">Exploitler</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="install_confirm_title">KernelSU kurulsun mu?</string>
+    <string name="install_confirm_body">Uygulama önce destek profilini doğrular, ardından exploit ve KernelSU payload\'ını indirip çalıştırır.</string>
+    <string name="action_confirm">Onayla</string>
+    <string name="action_cancel">Vazgeç</string>
+    <string name="action_close">Kapat</string>
+    <string name="action_retry">Tekrar dene</string>
+    <string name="action_done">Tamam</string>
+    <string name="action_back">Geri</string>
+    <string name="action_delete">Sil</string>
+    <string name="install_ksu_running">KernelSU modülü çalışıyor</string>
+    <string name="kernelsu_manager_required">Gerekli KernelSU Manager</string>
+    <string name="kernelsu_manager_open">İndirme sayfasını açmak için dokun</string><string name="kernelsu_manager_custom_required">Bu derleme kendi KernelSU Manager\'ını gerektiriyor</string><string name="kernelsu_manager_custom_replace">Resmi manager\'dan farklı imzalanmış ve adlandırılmış; bu derleme resmi olanı kabul etmiyor. İkisi birlikte kurulabilir.</string>
+    <string name="install_tap_retry">Tekrar denemek için dokun</string>
+    <string name="install_tap_start">KernelSU kurmak için dokun</string>
+    <string name="device">Cihaz</string>
+    <string name="firmware">Yazılım</string>
+    <string name="os_version">Sistem sürümü</string>
+    <string name="kernel">Çekirdek</string>
+    <string name="system">Sistem</string>
+    <string name="system_abi">Sistem ABI</string>
+    <string name="settings">Ayarlar</string>
+    <string name="version_format">%1$s (%2$d)</string>
+    <string name="language">Dil</string>
+    <string name="language_description">Uygulama dilini seç</string>
+    <string name="appearance">Görünüm</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="material_color">Vurgu rengi</string>
+    <string name="material_color_description">Arayüz vurgu paletini seç</string>
+    <string name="language_system">Sistemi takip et</string>
+    <string name="language_turkish" translatable="false">Türkçe</string>
+    <string name="language_korean" translatable="false">한국어</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_japanese" translatable="false">日本語</string>
+    <string name="language_chinese" translatable="false">简体中文</string>
+    <string name="color_dynamic">Sistem dinamiği</string>
+    <string name="color_blue">Mavi</string>
+    <string name="color_violet">Mor</string>
+    <string name="color_green">Yeşil</string>
+    <string name="color_orange">Turuncu</string>
+    <string name="history_title">Çalıştırma geçmişi</string>
+    <string name="history_empty_title">Henüz çalıştırma yok</string>
+    <string name="history_empty_description">Kurulum sonuçları ve günlükler burada görünecek.</string>
+    <string name="history_running">Çalışıyor</string>
+    <string name="history_succeeded">Başarılı</string>
+    <string name="history_failed">Başarısız</string><string name="history_skipped">Atlandı</string>
+    <string name="history_detail_title">Çalıştırma ayrıntıları</string>
+    <string name="history_started">Başlangıç: %1$s</string>
+    <string name="history_completed">Bitiş: %1$s</string>
+    <string name="history_log">Çalıştırma günlüğü</string>
+    <string name="history_log_empty">Henüz günlük çıktısı yok.</string>
+    <string name="history_clear_title">Çalıştırma geçmişi silinsin mi?</string>
+    <string name="history_clear_body">Kaydedilmiş tüm çalıştırmalar ve günlükleri bu cihazdan silinecek.</string>
+    <string name="history_delete_title">Bu çalıştırma silinsin mi?</string>
+    <string name="history_delete_body">Bu çalıştırma ve günlüğü bu cihazdan silinecek.</string>
+    <string name="history_payload">Payload: %1$s</string>
+
+    <string name="payload_release">Payload sürümü</string>
+    <string name="payload_current">Bu, şu anda yayınlanan sürüm.</string>
+    <string name="payload_unchecked">Daha yeni bir sürüm yayınlanıp yayınlanmadığı kontrol edilemedi.</string>
+    <string name="payload_outdated">Daha yeni bir sürüm yayınlandı: %1$s</string>
+    <string name="payload_fetching">Getiriliyor…</string>
+    <string name="payload_fetched">%1$s getirildi. Sonraki çalıştırma sürümü yeniden çözer.</string>
+    <string name="action_force_fetch">Zorla getir</string>
+    <string name="log_payload_release">[+] Payload sürümü: %1$s</string>
+    <string name="log_payload_newer">[!] Daha yeni bir payload sürümü yayınlandı: %1$s</string>
+    <string name="log_payload_check_failed">[!] Daha yeni payload sürümü kontrol edilemedi</string>
+    <string name="log_payload_fetching">[*] Payload sürümü zorla getiriliyor: %1$s</string>
+    <string name="log_payload_fetched">[+] Payload sürümü %1$s getirildi</string>
+
+    <string name="install_title">Kurulum</string>
+    <string name="install_keep_open">Kurulum bitene kadar bu ekranı açık tut</string>
+    <string name="install_live_progress">Günlük</string>
+    <string name="install_preparing">Hazırlanıyor…</string>
+    <string name="step_support_title">Destek kontrolü</string>
+    <string name="step_support_detail">Cihaz ve yazılım profilini doğrula</string>
+    <string name="step_download_title">İndirme</string>
+    <string name="step_download_detail">Destek manifestini yükle</string>
+    <string name="step_exploit_title">Çekirdek exploit\'i</string>
+    <string name="step_exploit_detail">Geçici root elde et</string>
+    <string name="step_ksu_title">KernelSU yükle</string>
+    <string name="step_ksu_detail">Modülü late-load et ve kontrol kanalını doğrula</string>
+    <string name="phase_checking">Desteklenen cihaz ve yazılım kontrol ediliyor</string>
+    <string name="phase_ready">Kuruluma hazır</string>
+    <string name="phase_downloading">Sürüme sabitlenmiş payload\'lar indiriliyor</string>
+    <string name="phase_exploiting">Bu 10 dakika veya daha uzun sürebilir. Cihaz ısınabilir ya da yanıt vermeyi durdurabilir.</string>
+    <string name="phase_loading_ksu">Elde edilen geçici root ile KernelSU yükleniyor</string>
+    <string name="phase_installed">KernelSU modülü ve kontrol kanalı doğrulandı</string>
+    <string name="phase_failed">Aşağıdaki günlükte hata noktasını incele</string><string name="phase_skipped">Cihazı yeniden başlat, sonra bir kez çalıştır</string>
+
+    <string name="status_ksu_active">KernelSU etkin</string>
+    <string name="status_not_installed">Kurulu değil</string>
+    <string name="status_support_failed">Destek kontrolü başarısız</string>
+    <string name="status_checking_github">Destek manifesti kontrol ediliyor</string>
+    <string name="status_downloading_payload">Payload\'lar indiriliyor</string>
+    <string name="status_exploit_running">Çekirdek exploit\'i çalışıyor</string>
+    <string name="status_ksu_loading">KernelSU late-load ediliyor</string>
+    <string name="status_install_failed">Kurulum başarısız</string><string name="status_install_skipped">Atlandı — önce yeniden başlatma gerekiyor</string>
+    <string name="log_profile">[+] Destek profili: %1$s</string>
+    <string name="log_download_verified">[+] Payload indirmesi tamamlandı</string>
+    <string name="log_install_complete">[+] Kurulum tamamlandı</string>
+    <string name="log_bootstrap_root">[+] Geçici root elde edildi</string>
+    <string name="log_ksu_staged">[+] KernelSU hazırlığı tamamlandı</string>
+    <string name="log_ksu_control_verified">[+] KernelSU kontrol kanalı doğrulandı</string>
+    <string name="error_helper_unavailable">Geçici root yardımcısı çalıştırılabilir değil</string>
+    <string name="error_exploit_stalled">Exploit günlüğü 90 saniye boyunca ilerlemedi</string>
+    <string name="error_exploit_timeout">Exploit 15 dakikalık sınırı aştı</string>
+    <string name="error_payload_exit">Payload çalıştırması başarısız: %1$d%2$s</string>
+    <string name="error_success_marker">Exploit başarı işaretleri bulunamadı</string><string name="error_leak_channel_pinned">Bu açılışta zaten bir kez root alındı ve çekirdek tabanı sızıntısı yeniden başlatmadan çalışamaz. Cihazı yeniden başlat ve bir kez dene.</string>
+    <string name="error_ksu_stage">KernelSU hazırlığı başarısız: %1$s</string>
+    <string name="error_ksu_verify">KernelSU late-load veya kontrol doğrulaması başarısız (rc=%1$d): %2$s</string>
+    <string name="error_boot_id">Geçerli boot_id okunamadı</string>
+    <string name="error_receipt">Kurulum doğrulama kaydı yazılamadı</string>
+
+    <string name="artifact_exploit">exploit</string>
+    <string name="artifact_kernelsu">KernelSU</string>
+    <string name="repo_no_profile">Bu yazılımla tam olarak eşleşen destek profili yok</string>
+    <string name="repo_downloading">%1$s indiriliyor</string>
+    <string name="repo_size_mismatch">%1$s boyutu destek manifestiyle uyuşmuyor</string>
+    <string name="repo_size_exceeded">%1$s bildirilen boyutu aştı</string>
+    <string name="repo_incomplete">%1$s indirmesi tamamlanmadı</string>
+
+    <string name="repo_verified">%1$s doğrulandı</string>
+    <string name="repo_release_invalid">Geçersiz bir payload sürümü döndü</string>
+    <string name="repo_feed_missing">Payload sürümünde %1$s dosyası yok</string>
+    <string name="repo_url_invalid">Bu yapı deposuna izin verilmiyor</string>
+    <string name="repo_response_too_large">Yanıt boyut sınırını aştı</string>
+    <string name="open_telegram">Telegram\'ı aç</string>
+    <string name="telegram_card_title">SteriaRoot topluluğu</string>
+    <string name="telegram_card_description">Duyurular, destek ve yeni sürümler Telegram\'da.</string>
+    <string name="action_continue">Yine de devam et</string>
+    <string name="action_next">İleri</string>
+    <string name="advanced">Gelişmiş</string>
+    <string name="advanced_mode">Gelişmiş mod</string>
+    <string name="advanced_mode_description">Kurulum sırasında çekirdek ve yazılım profilini elle seç</string>
+    <string name="about">Hakkında</string>
+    <string name="fork_notice">SteriaRoot, WitAqua-tools\'un Root My Device projesinin bir fork\'udur; o proje de BuSung-dev\'in Root My Galaxy projesinin fork\'udur. Apache Lisansı 2.0 kapsamında kullanılır.</string>
+    <string name="repo_profile_missing">%1$s destek profili artık mevcut değil</string>
+    <string name="select_device_title">Destek profili seç</string>
+    <string name="select_device_description">Bu kurulumda kullanılacak çekirdek ve yazılım profilini seç.</string>
+    <string name="show_my_kernel_only">Yalnızca kendi çekirdeğimi göster</string>
+    <string name="no_matching_kernels">Bu çekirdekle eşleşen profil yok.</string>
+    <string name="kernel_mismatch_title">Çekirdek uyuşmazlığı</string>
+    <string name="kernel_mismatch_body">Bu telefon %1$s çekirdeğini kullanıyor, ancak seçilen profil %2$s hedefliyor. Çalıştırmak cihazı çökertebilir veya zarar verebilir.</string>
+    <string name="build_mismatch_title">Yazılım uyuşmazlığı</string>
+    <string name="build_mismatch_body">Bu telefon %1$s derlemesini kullanıyor, ancak seçilen profil %2$s hedefliyor. Offsetler uyumsuz olabilir.</string>
+    <string name="debug_mode">Hata ayıklama modu</string>
+    <string name="debug_mode_description">Yayınlanan akış yerine cihazdaki bir klasörden payload oku. Bir hedefi hazırlamak için.</string>
+    <string name="debug_payload_folder">Yerel payload klasörü</string>
+    <string name="debug_payload_folder_description">%1$s, uygulama payload\'ı ve ksud dosyalarını barındıran klasör</string>
+    <string name="debug_payload_folder_unset">Seçilmedi</string>
+    <string name="debug_local_payload_active">Yerel payload</string>
+    <string name="debug_local_payload_unverified">Bu cihazdan okunur; indirilen payload\'ın geçtiği kontrollerin hiçbirini geçmez</string>
+    <string name="status_reading_local">Yerel payload okunuyor</string>
+    <string name="status_local_failed">Yerel payload kullanılamıyor</string>
+    <string name="log_local_source">[*] Akış atlandı: payload %1$s konumundan okundu</string>
+    <string name="log_local_overrides">[*] Hata ayıklama modu açık, bu yüzden %1$s profili yerine yerel payload kullanılıyor</string>
+    <string name="log_local_ready">[+] Yerel payload hazır</string>
+    <string name="local_no_folder">Yerel payload klasörü seçilmedi</string>
+    <string name="local_manifest_field">Yerel payload manifestinde %1$s yok</string>
+    <string name="local_file_missing">Seçilen klasörde %1$s yok</string>
+    <string name="local_manifest_unparsable">%1$s okunabilir bir payload manifesti içermiyor</string>
+    <string name="local_device_mismatch">Yerel payload %1$s %2$s bildiriyor, ancak bu cihaz %3$s</string>
+    <string name="local_copying">%1$s kopyalanıyor</string>
+    <string name="local_copied">%1$s kopyalandı (%2$d bayt)</string>
+    <string name="local_unreadable">%1$s seçilen klasörden okunamadı</string>
+    <string name="local_too_large">%1$s bir payload için izin verilenden büyük</string>
+    <string name="local_empty">%1$s boş</string>
+    <string name="local_not_elf">%1$s bir ELF ikilisi değil</string>
+    <string name="payload_local">Yerel klasörden okundu, kontrol edilecek bir sürüm yok</string>
+    <string name="action_reload_local">Yeniden oku</string>
+    <string name="install_confirm_body_local">Hata ayıklama modu açık: exploit ve KernelSU payload\'ı indirilmek yerine bu cihazdaki %1$s klasöründen okunuyor.</string>
+
+    <string name="exploits_description">Bu derlemede kullanılabilen geçici root zinciri ve bilinen diğer çekirdek açıkları. Yalnızca cihazın çekirdeğine ve yazılımına birebir uyan bir payload çalışabilir.</string>
+    <string name="exploit_supported">Etkin</string>
+    <string name="exploit_unsupported">Payload yok</string>
+    <string name="exploit_supported_note">Bu zincir, desteklenen cihaz profilleriyle birlikte gelir; kurulum akışında kullanılır.</string>
+    <string name="exploit_unsupported_note">Sadece açık kaydı olarak listelenir. Çalıştırmak için o çekirdek sürümüne özel derlenmiş bir payload gerekir; bu derlemede böyle bir payload yok.</string>
+    <string name="exploit_catalog_title">Geçici root açıkları</string>
+    <string name="exploit_chain_title">Kullanılan zincir</string>
+    <string name="exploit_payloads_title">Yayınlanan payloadlar</string>
+    <string name="exploit_payloads_description">Payload deposunun son sürümünde yayınlanan her exploit ikilisi, hedeflediği cihazla birlikte tek tek listelenir. Liste destek akışından okunur; cihaz seçiminde kullanılan payloadların aynısıdır.</string>
+    <string name="exploit_payload_badge">Payload var</string>
+    <string name="exploit_payload_device">%1$s · %2$s</string>
+    <string name="exploit_payload_firmware">%1$s · çekirdek %2$s</string>
+    <string name="exploit_payload_artifact">Dosya: %1$s (%2$s)</string>
+    <string name="exploit_payload_kernelsu">KernelSU: %1$s</string>
+    <string name="exploit_payload_install">Bu payload ile kur</string>
+    <string name="exploit_payloads_empty">Yayınlanan sürümde payload bulunamadı.</string>
+    <string name="exploit_other_title">Diğer geçici root açıkları</string>
+</resources>

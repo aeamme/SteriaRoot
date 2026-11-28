@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.cxx/
+.idea/
+local.properties
+**/build/
+captures/
+*.iml
+
+# release signing key — supplied by CI from the STORE_FILE secret, never committed
+app/release.jks
+
+# build çıktıları / taşıma arşivleri
+artifacts/
+token
